@@ -1,0 +1,6 @@
+{
+  "vi_iterations": 32,
+  "qi_iterations": 32,
+  "policies_match": false,
+  "max_value_diff": 0.0
+}
