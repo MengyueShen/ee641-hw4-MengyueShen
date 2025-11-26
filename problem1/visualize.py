@@ -23,11 +23,11 @@ class GridWorldVisualizer:
         """
         self.grid_size = grid_size
 
-        # Define special positions
+        # Define special positions (must match environment.py)
         self.start_pos = (0, 0)
         self.goal_pos = (4, 4)
-        self.obstacles = [(1, 2), (2, 1)]
-        self.penalties = [(3, 3), (3, 0)]
+        self.obstacles = [(2, 2), (1, 3)]
+        self.penalties = [(3, 1), (0, 3)]
 
     def plot_value_function(self, values: np.ndarray, title: str = "Value Function") -> None:
         """
